@@ -46,28 +46,28 @@
 
 ## 2. Weightage and priority
 
-**Observed in the 3 PYQ2026 papers** (25 maths questions each) against the README's expected range:
+**Observed in the 3 PYQ2026 papers** (25 maths questions each) against the README's expected range. **Each question is 1 mark, so average questions = average marks** (a wrong answer costs ⅓ mark).
 
-| Chapter | P1 | P2 | P3 | Avg / paper | README expected | Priority |
-|---|---:|---:|---:|---:|---|---|
-| Interest | 3 | 2 | 3 | 2.7 | 1 to 2 | **Top** |
-| Mensuration | 4 | 2 | 2 | 2.7 | 2 to 3 | **Top** |
-| Percentage | 2 | 3 | 2 | 2.3 | 1 to 2 | **Top** |
-| Profit & Loss | 2 | 2 | 2 | 2.0 | 1 to 2 | **Top** |
-| Speed, Time & Distance | 2 | 2 | 2 | 2.0 | 1 to 2 | **Top** |
-| Trigonometry | 2 | 2 | 2 | 2.0 | 1 to 2 | **Top** |
-| Algebra | 1 | 1 | 3 | 1.7 | 2 to 3 | High |
-| Elementary Statistics | 2 | 1 | 2 | 1.7 | 0 to 1 | High |
-| Ratio & Proportion | 2 | 1 | 2 | 1.7 | 1 to 2 | High |
-| Time & Work | 1 | 1 | 2 | 1.3 | 1 to 2 | High |
-| Data Interpretation | 1 | 1 | 1 | 1.0 | 1 to 2 | High (always 1) |
-| Mixture & Alligation | 1 | 2 | 0 | 1.0 | 0 to 1 | Medium |
-| Number System | 1 | 2 | 0 | 1.0 | 3 to 4 | Medium |
-| Average | 0 | 1 | 1 | 0.7 | 0 to 1 | Medium |
-| Geometry | 0 | 1 | 1 | 0.7 | 1 to 2 | Medium |
-| Problem on Age | 0 | 1 | 0 | 0.3 | 0 to 1 | Low |
-| Simplification | 1 | 0 | 0 | 0.3 | 3 to 4 | Low (but it hides inside other questions) |
-| **Total** | **25** | **25** | **25** | **25.0** | 24 to 25 (+ DI 1 to 2) | |
+| Chapter | P1 | P2 | P3 | Avg marks / paper | Marks range | README expected | Priority |
+|---|---:|---:|---:|---:|---:|---|---|
+| Interest | 3 | 2 | 3 | 2.7 | 2 to 3 | 1 to 2 | **Top** |
+| Mensuration | 4 | 2 | 2 | 2.7 | 2 to 4 | 2 to 3 | **Top** |
+| Percentage | 2 | 3 | 2 | 2.3 | 2 to 3 | 1 to 2 | **Top** |
+| Profit & Loss | 2 | 2 | 2 | 2.0 | 2 | 1 to 2 | **Top** |
+| Speed, Time & Distance | 2 | 2 | 2 | 2.0 | 2 | 1 to 2 | **Top** |
+| Trigonometry | 2 | 2 | 2 | 2.0 | 2 | 1 to 2 | **Top** |
+| Algebra | 1 | 1 | 3 | 1.7 | 1 to 3 | 2 to 3 | High |
+| Elementary Statistics | 2 | 1 | 2 | 1.7 | 1 to 2 | 0 to 1 | High |
+| Ratio & Proportion | 2 | 1 | 2 | 1.7 | 1 to 2 | 1 to 2 | High |
+| Time & Work | 1 | 1 | 2 | 1.3 | 1 to 2 | 1 to 2 | High |
+| Data Interpretation | 1 | 1 | 1 | 1.0 | 1 | 1 to 2 | High (always 1) |
+| Mixture & Alligation | 1 | 2 | 0 | 1.0 | 0 to 2 | 0 to 1 | Medium |
+| Number System | 1 | 2 | 0 | 1.0 | 0 to 2 | 3 to 4 | Medium |
+| Average | 0 | 1 | 1 | 0.7 | 0 to 1 | 0 to 1 | Medium |
+| Geometry | 0 | 1 | 1 | 0.7 | 0 to 1 | 1 to 2 | Medium |
+| Problem on Age | 0 | 1 | 0 | 0.3 | 0 to 1 | 0 to 1 | Low |
+| Simplification | 1 | 0 | 0 | 0.3 | 0 to 1 | 3 to 4 | Low (but it hides inside other questions) |
+| **Total** | **25** | **25** | **25** | **25.0** | 25 | 24 to 25 (+ DI 1 to 2) |  |
 
 > **Takeaways.** Six chapters (Interest, Mensuration, Percentage, Profit & Loss, Speed-Time-Distance, Trigonometry) give 14 to 15 questions per paper, so master them first. **Profit & Loss, Speed-Time-Distance, Trigonometry and Data Interpretation were the same count in every paper** (2, 2, 2 and 1), which makes them the safest marks. Trigonometry was exactly 2 every time, so do not skip it. Simplification and Number System came out far lower than the README's 3 to 4 each, but BODMAS and fractions are needed inside almost every other question.
 >

@@ -36,6 +36,31 @@
 - Learn **winners, host cities, dates, themes, numbers and names of schemes**. Skip long background.
 - Read section 16 (rapid revision) last, the evening before the exam, then try section 17.
 
+### 1.1 Topic-wise marks (observed in the 3 PYQ2026 papers, 20 marks per paper)
+
+Each question is 1 mark, so average questions = average marks. Wrong answers cost ⅓ mark.
+
+| Topic | P1 | P2 | P3 | Avg marks / paper | Marks range | Section in this file |
+|---|---:|---:|---:|---:|---:|---|
+| Sports | 3 | 2 | 2 | 2.3 | 2 to 3 | [3](#3-sports) |
+| Awards & Honours | 2 | 3 | 1 | 2.0 | 1 to 3 | [4](#4-awards--honours) |
+| Govt Policies & Schemes | 0 | 1 | 5 | 2.0 | 0 to 5 | [9](#9-government-policies--schemes) |
+| National Affairs | 2 | 2 | 2 | 2.0 | 2 | [5](#5-polity-state--national-affairs) |
+| Science & Technology | 3 | 1 | 1 | 1.7 | 1 to 3 | [8](#8-science--technology-and-defence) |
+| Agreements & MoU | 1 | 2 | 1 | 1.3 | 1 to 2 | [7](#7-agreements--mou) |
+| Business & Economy | 2 | 1 | 1 | 1.3 | 1 to 2 | [6](#6-business--economy) |
+| Indexes & Reports | 2 | 1 | 1 | 1.3 | 1 to 2 | [10](#10-indexes--reports) |
+| Polity | 1 | 1 | 2 | 1.3 | 1 to 2 | [5](#5-polity-state--national-affairs) |
+| Days & Events | 0 | 2 | 1 | 1.0 | 0 to 2 | [11](#11-days--events) |
+| International Affairs | 2 | 1 | 0 | 1.0 | 0 to 2 | [12](#12-international-affairs) |
+| States Affairs | 1 | 1 | 1 | 1.0 | 1 | [5](#5-polity-state--national-affairs) |
+| Books & Authors | 0 | 2 | 0 | 0.7 | 0 to 2 | [15](#15-not-covered-yet-gaps) (gap) |
+| Films & Entertainment | 1 | 0 | 1 | 0.7 | 0 to 1 | [4](#4-awards--honours) |
+| Person in News | 0 | 0 | 1 | 0.3 | 0 to 1 | [13](#13-appointments) |
+| **Total** | **20** | **20** | **20** | **20.0** | 20 | |
+
+> Sports, Awards, Govt Schemes and National Affairs together carry about 8 of the 20 marks. National Affairs (2) and States Affairs (1) were the same in every paper, while Govt Policies & Schemes swung from 0 to 5, so do not skip it.
+
 ---
 
 ## 2. Month-by-month timeline

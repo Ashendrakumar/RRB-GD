@@ -46,28 +46,28 @@
 
 ## 2. Weightage and priority
 
-**Observed in the 3 PYQ2026 papers** (30 reasoning questions each) against the README's expected range:
+**Observed in the 3 PYQ2026 papers** (30 reasoning questions each) against the README's expected range. **Each question is 1 mark, so average questions = average marks** (a wrong answer costs ⅓ mark).
 
-| Chapter | P1 | P2 | P3 | Avg / paper | README expected | Priority |
-|---|---:|---:|---:|---:|---|---|
-| Arrangement and Pattern | 5 | 6 | 6 | 5.7 | 2 to 3 | **Top** |
-| Analogy | 5 | 5 | 5 | 5.0 | 2 to 3 | **Top** |
-| Coding-Decoding | 4 | 3 | 5 | 4.0 | 1 to 2 | **Top** |
-| Puzzle | 3 | 2 | 2 | 2.3 | 3 to 4 | High |
-| Blood Relations | 2 | 2 | 2 | 2.0 | 0 to 1 | High |
-| Classification | 2 | 2 | 2 | 2.0 | 1 to 2 | High |
-| Mathematical Operations | 2 | 3 | 1 | 2.0 | not listed | High |
-| Seating Arrangement | 2 | 2 | 2 | 2.0 | 1 to 2 | High |
-| Series | 2 | 2 | 2 | 2.0 | 3 to 4 | High |
-| Direction and Distance | 1 | 0 | 2 | 1.0 | 1 to 2 | Medium |
-| Syllogism | 2 | 1 | 0 | 1.0 | 1 to 2 | Medium |
-| Ordering and Ranking | 0 | 1 | 1 | 0.7 | 0 to 1 | Low (easy marks) |
-| Data Sufficiency | 0 | 1 | 0 | 0.3 | 0 to 1 | Low |
-| Venn Diagram | 0 | 0 | 0 | 0 | 1 to 2 | Not seen |
-| Non-Verbal (figure) | 0 | 0 | 0 | 0 | 1 to 2 | Not seen |
-| Clock and Calendar | 0 | 0 | 0 | 0 | 0 to 1 | Not seen |
-| Statements (Arguments, Assumptions, Conclusions) | 0 | 0 | 0 | 0 | 2 to 3 | Not seen |
-| **Total** | **30** | **30** | **30** | **30** | | |
+| Chapter | P1 | P2 | P3 | Avg marks / paper | Marks range | README expected | Priority |
+|---|---:|---:|---:|---:|---:|---|---|
+| Arrangement and Pattern | 5 | 6 | 6 | 5.7 | 5 to 6 | 2 to 3 | **Top** |
+| Analogy | 5 | 5 | 5 | 5.0 | 5 | 2 to 3 | **Top** |
+| Coding-Decoding | 4 | 3 | 5 | 4.0 | 3 to 5 | 1 to 2 | **Top** |
+| Puzzle | 3 | 2 | 2 | 2.3 | 2 to 3 | 3 to 4 | High |
+| Blood Relations | 2 | 2 | 2 | 2.0 | 2 | 0 to 1 | High |
+| Classification | 2 | 2 | 2 | 2.0 | 2 | 1 to 2 | High |
+| Mathematical Operations | 2 | 3 | 1 | 2.0 | 1 to 3 | not listed | High |
+| Seating Arrangement | 2 | 2 | 2 | 2.0 | 2 | 1 to 2 | High |
+| Series | 2 | 2 | 2 | 2.0 | 2 | 3 to 4 | High |
+| Direction and Distance | 1 | 0 | 2 | 1.0 | 0 to 2 | 1 to 2 | Medium |
+| Syllogism | 2 | 1 | 0 | 1.0 | 0 to 2 | 1 to 2 | Medium |
+| Ordering and Ranking | 0 | 1 | 1 | 0.7 | 0 to 1 | 0 to 1 | Low (easy marks) |
+| Data Sufficiency | 0 | 1 | 0 | 0.3 | 0 to 1 | 0 to 1 | Low |
+| Venn Diagram | 0 | 0 | 0 | 0 | 0 | 1 to 2 | Not seen |
+| Non-Verbal (figure) | 0 | 0 | 0 | 0 | 0 | 1 to 2 | Not seen |
+| Clock and Calendar | 0 | 0 | 0 | 0 | 0 | 0 to 1 | Not seen |
+| Statements (Arguments, Assumptions, Conclusions) | 0 | 0 | 0 | 0 | 0 | 2 to 3 | Not seen |
+| **Total** | **30** | **30** | **30** | **30** | 30 |  |  |
 
 > **Takeaways.** Arrangement and Pattern, Analogy and Coding-Decoding together make about half the section (roughly 15 of 30). Analogy was exactly 5 in every paper. Blood Relations, Classification, Seating Arrangement and Series were exactly 2 in every paper, so they are the safest marks. The four chapters marked "Not seen" (Venn, Non-Verbal, Clock and Calendar, Statements) still carry README ranges, so keep them for a short revision only, after the top chapters are solid.
 >
