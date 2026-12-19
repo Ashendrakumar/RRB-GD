@@ -181,6 +181,8 @@ General knowledge and current affairs topics to assess the candidate's knowledge
 
 ## 6. Subject-wise Expected Weightage
 
+> **Observed in real 2026 papers:** exact question counts from 3 PYQ2026 CBT-1 papers (300 questions) are in [`PYQ2026/WEIGHTAGE-2026.md`](PYQ2026/WEIGHTAGE-2026.md).
+
 Use this table to allocate preparation time and prioritise high-scoring areas. Values are the **expected number of questions** per chapter.
 
 ### 6.1 General Awareness
