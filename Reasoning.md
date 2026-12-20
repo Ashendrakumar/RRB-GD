@@ -298,7 +298,7 @@ Includes **dictionary order**, **alphabet and number arrangement**, and **counti
 | Brother's wife | Sister-in-law (**bhabhi**) |
 | Wife's brother | Brother-in-law (**saala**) |
 | Sister's husband | Brother-in-law (**jija**) |
-| Father's only son | Himself or his brother (check the question) |
+| Father's only son | Himself (if the speaker is male) or the speaker's brother (if the speaker is female) |
 
 **Example:** pointing to a man, a woman says "His mother is the only daughter of my mother." The only daughter of her mother is **herself**, so the man is her **son**.
 
@@ -338,7 +338,7 @@ Includes **dictionary order**, **alphabet and number arrangement**, and **counti
 | Minute hand speed | 6° per minute |
 | Hour hand speed | 0.5° per minute |
 | Hands overlap | 11 times in 12 hours, **22 times in a day** |
-| Hands at right angle | **22 times** in a day |
+| Hands at right angle | **44 times** in a day (22 in 12 hours) |
 | Hands in a straight line (180°) | **22 times** in a day |
 
 **Examples:** at 3:00 the angle is |90 − 0| = **90°**. At 4:30 the angle is |120 − 165| = **45°**.
@@ -448,7 +448,7 @@ Includes **dictionary order**, **alphabet and number arrangement**, and **counti
 | Embedded figure | Check the **shape in the corner** first. It rules out most options. |
 | Dice | Opposite faces never touch. Two dice with a common face help find the opposite pairs. |
 
-**Triangle count:** a triangle cut by lines from one vertex to the opposite side with n lines has **n(n + 1)/2** triangles.
+**Triangle count:** a triangle cut by lines from one vertex to the opposite side with n lines has **(n + 1)(n + 2)/2** triangles (n = 1 gives 3, n = 2 gives 6). If n is instead the number of segments on the base, the count is n(n + 1)/2.
 
 **Square count (n × n grid):** total squares = 1² + 2² + … + n² (for a 3 × 3 grid, 14 squares; for 4 × 4, 30).
 
@@ -497,7 +497,7 @@ Includes **dictionary order**, **alphabet and number arrangement**, and **counti
 | Direction | Join start to end; 3-4-5, 5-12-13, 8-15-17 |
 | Shadow | Morning west, evening east |
 | Clock angle | \|30H − 5.5M\| |
-| Clock hands | Overlap 22 / right angle 22 / straight 22 times a day |
+| Clock hands | Overlap 22 / right angle **44** / straight 22 times a day |
 | Mirror clock | 11:60 − time |
 | Odd days | Ordinary 1, leap 2, 100 yrs 5, 200 yrs 3, 300 yrs 1, 400 yrs 0 |
 | Leap year | ÷ 4; century ÷ 400 |
@@ -506,7 +506,7 @@ Includes **dictionary order**, **alphabet and number arrangement**, and **counti
 | Circle seating | Inside: left = clockwise. Outside: left = anticlockwise |
 | Venn | Inside (all), overlap (can be both), separate (cannot be both) |
 | Mirror vs water | Mirror: left-right swap. Water: up-down swap |
-| Triangle count | n(n + 1)/2 for n lines from one vertex |
+| Triangle count | (n + 1)(n + 2)/2 for n lines from one vertex |
 | Statements | Use only the statement. "All / always / never" is usually too strong |
 
 ---

@@ -36,7 +36,7 @@
 ## 1. How to use this file
 
 - Maths is **25 of 100 questions**. It is the section where preparation pays back fastest, because the same question types repeat.
-- In the 3 papers analysed for 2026, the section was **topic-concentrated**: Interest, Mensuration, Percentage, Profit & Loss, Speed-Time-Distance and Trigonometry gave about **half** of all questions (14 to 15 per paper).
+- In the 3 papers analysed for 2026, the section was **topic-concentrated**: Interest, Mensuration, Percentage, Profit & Loss, Speed-Time-Distance and Trigonometry gave about **half** of all questions (13 to 15 per paper, 41 of 75 in all).
 - Several question **types repeated almost unchanged** across shifts: successive discounts across four shops, the mode from the mean-median relation, the indices relation `x^z = y^n`, trains in opposite directions, half-yearly compound interest, and LCM with blinking lights (all in [`PYQ2026/WEIGHTAGE-2026.md`](PYQ2026/WEIGHTAGE-2026.md) section 6).
 - Learn the **formula once**, then solve 10 questions of that type. Do not read every chapter in one sitting.
 - Each question is 1 mark with **1/3 negative marking**. Skip a question only if you cannot cut it to two options.
@@ -69,7 +69,7 @@
 | Simplification | 1 | 0 | 0 | 0.3 | 0 to 1 | 3 to 4 | Low (but it hides inside other questions) |
 | **Total** | **25** | **25** | **25** | **25.0** | 25 | 24 to 25 (+ DI 1 to 2) |  |
 
-> **Takeaways.** Six chapters (Interest, Mensuration, Percentage, Profit & Loss, Speed-Time-Distance, Trigonometry) give 14 to 15 questions per paper, so master them first. **Profit & Loss, Speed-Time-Distance, Trigonometry and Data Interpretation were the same count in every paper** (2, 2, 2 and 1), which makes them the safest marks. Trigonometry was exactly 2 every time, so do not skip it. Simplification and Number System came out far lower than the README's 3 to 4 each, but BODMAS and fractions are needed inside almost every other question.
+> **Takeaways.** Six chapters (Interest, Mensuration, Percentage, Profit & Loss, Speed-Time-Distance, Trigonometry) give 13 to 15 questions per paper (15, 13 and 13), so master them first. **Profit & Loss, Speed-Time-Distance, Trigonometry and Data Interpretation were the same count in every paper** (2, 2, 2 and 1), which makes them the safest marks. Trigonometry was exactly 2 every time, so do not skip it. Simplification and Number System came out far lower than the README's 3 to 4 each, but BODMAS and fractions are needed inside almost every other question.
 >
 > **Not seen in any paper:** Progression, Data Sufficiency, Clock & Calendar, and Square Root as a separate chapter. Clock & Calendar is covered in [`Reasoning.md`](Reasoning.md) section 14. Pipes and Cistern appeared once, counted inside Time & Work.
 >
@@ -491,7 +491,7 @@
 |---|---|
 | **LCM × HCF** | = **product of the two numbers** |
 | Blinking lights, bells, flashes together again after | **LCM of the intervals** |
-| Largest number dividing a, b, c leaving remainders | HCF of the differences |
+| Largest number dividing a, b, c leaving the **same** remainder | HCF of the differences. If the remainders are different (r₁, r₂, r₃), use HCF(a − r₁, b − r₂, c − r₃) |
 | Smallest number leaving a remainder r with a, b, c | LCM + r |
 | Number of factors | If N = pᵃ × qᵇ × rᶜ, then (a + 1)(b + 1)(c + 1) |
 
