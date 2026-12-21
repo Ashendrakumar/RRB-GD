@@ -20,6 +20,7 @@ Official website: [www.rrbcdg.gov.in](https://www.rrbcdg.gov.in)
 6. [Subject-wise Expected Weightage](#6-subject-wise-expected-weightage)
 7. [Physical Efficiency Test (PET)](#7-physical-efficiency-test-pet)
 8. [Study Plan Checklist](#8-study-plan-checklist)
+9. [Study Notes](#9-study-notes)
 
 ---
 
@@ -328,7 +329,7 @@ Use this table to allocate preparation time and prioritise high-scoring areas. V
 
 ### 6.6 Topic-wise marks (observed in the 3 PYQ2026 papers)
 
-Every question is **1 mark** and each wrong answer costs **⅓ mark**, so average questions = average marks. Source: [`PYQ2026/WEIGHTAGE-2026.md`](PYQ2026/WEIGHTAGE-2026.md). Detailed notes: [`Maths.md`](Maths.md), [`Reasoning.md`](Reasoning.md), [`Current.md`](Current.md).
+Every question is **1 mark** and each wrong answer costs **⅓ mark**, so average questions = average marks. Source: [`PYQ2026/WEIGHTAGE-2026.md`](PYQ2026/WEIGHTAGE-2026.md). Detailed notes: [`Maths.md`](Maths.md), [`Reasoning.md`](Reasoning.md), [`Science.md`](Science.md), [`Current.md`](Current.md), [`StaticGK.md`](StaticGK.md).
 
 #### Marks by subject
 
@@ -450,6 +451,19 @@ Based on CBT-1 performance, candidates are shortlisted for the PET at **three ti
 - [ ] Solve previous year papers and full-length mock tests
 - [ ] Prepare for the **PET** (35 kg / 20 kg carry and 1000 m run)
 - [ ] Keep documents ready for Document Verification and Medical
+
+---
+
+## 9. Study Notes
+
+| File | Subject | What it has |
+|---|---|---|
+| [`Maths.md`](Maths.md) | Mathematics (25 marks) | Chapter notes, weightage, formulas, practice questions |
+| [`Reasoning.md`](Reasoning.md) | Reasoning (30 marks) | Topic notes, weightage, shortcuts, practice questions |
+| [`Science.md`](Science.md) | General Science (25 marks) | Weightage analysis, 15 chapters, rapid revision, 50 practice questions |
+| [`Current.md`](Current.md) | Current affairs (20 marks, mostly recent events) | Recent events, appointments, awards, schemes |
+| [`StaticGK.md`](StaticGK.md) | Static GK (polity, history, geography, economy, environment, culture, railways) | PYQ-based weightage, facts that changed in 2025 and 2026, 60 practice questions |
+| [`PYQ2026/WEIGHTAGE-2026.md`](PYQ2026/WEIGHTAGE-2026.md) | All subjects | Question counts from the 3 PYQ2026 papers |
 
 ---
 
