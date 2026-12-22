@@ -6,30 +6,33 @@
 >
 > **Prepared on 19 Dec 2026.** The attached Sheet could not be opened when the notes were built (the page did not load), so **its data is not merged here**. Compare it with section 2 before the exam.
 
+> **Question sheets added.** Every maths question from the 2026, 2025 and 2022 papers is now sorted by topic. See the [master index](Maths-Questions/Index.md) and the sheet linked under each topic below.
+
 ## Contents
 
 1. [How to use this file](#1-how-to-use-this-file)
 2. [Weightage and priority](#2-weightage-and-priority)
-3. [Interest (Simple and Compound)](#3-interest-simple-and-compound)
-4. [Mensuration](#4-mensuration)
-5. [Percentage](#5-percentage)
-6. [Profit and Loss](#6-profit-and-loss)
-7. [Speed, Time and Distance](#7-speed-time-and-distance)
-8. [Trigonometry](#8-trigonometry)
-9. [Algebra](#9-algebra)
-10. [Elementary Statistics](#10-elementary-statistics)
-11. [Ratio and Proportion](#11-ratio-and-proportion)
-12. [Time and Work (with Pipes and Cistern)](#12-time-and-work-with-pipes-and-cistern)
-13. [Data Interpretation](#13-data-interpretation)
-14. [Mixture and Alligation](#14-mixture-and-alligation)
-15. [Number System (LCM and HCF)](#15-number-system-lcm-and-hcf)
-16. [Average](#16-average)
-17. [Geometry](#17-geometry)
-18. [Problems on Age](#18-problems-on-age)
-19. [Simplification and Square Root](#19-simplification-and-square-root)
+3. [Interest (Simple and Compound)](#3-interest-simple-and-compound) · [question sheet, 285 PYQs](Maths-Questions/topics/03-interest.md)
+4. [Mensuration](#4-mensuration) · [question sheet, 444 PYQs](Maths-Questions/topics/04-mensuration.md)
+5. [Percentage](#5-percentage) · [question sheet, 382 PYQs](Maths-Questions/topics/05-percentage.md)
+6. [Profit and Loss](#6-profit-and-loss) · [question sheet, 481 PYQs](Maths-Questions/topics/06-profit-loss.md)
+7. [Speed, Time and Distance](#7-speed-time-and-distance) · [question sheet, 367 PYQs](Maths-Questions/topics/07-speed-time-distance.md)
+8. [Trigonometry](#8-trigonometry) · [question sheet, 210 PYQs](Maths-Questions/topics/08-trigonometry.md)
+9. [Algebra](#9-algebra) · [question sheet, 664 PYQs](Maths-Questions/topics/09-algebra.md)
+10. [Elementary Statistics](#10-elementary-statistics) · [question sheet, 278 PYQs](Maths-Questions/topics/10-statistics.md)
+11. [Ratio and Proportion](#11-ratio-and-proportion) · [question sheet, 159 PYQs](Maths-Questions/topics/11-ratio-proportion.md)
+12. [Time and Work (with Pipes and Cistern)](#12-time-and-work-with-pipes-and-cistern) · [question sheet, 300 PYQs](Maths-Questions/topics/12-time-work.md)
+13. [Data Interpretation](#13-data-interpretation) · [question sheet, 233 PYQs](Maths-Questions/topics/13-data-interpretation.md)
+14. [Mixture and Alligation](#14-mixture-and-alligation) · [question sheet, 40 PYQs](Maths-Questions/topics/14-mixture-alligation.md)
+15. [Number System (LCM and HCF)](#15-number-system-lcm-and-hcf) · [question sheet, 422 PYQs](Maths-Questions/topics/15-number-system.md)
+16. [Average](#16-average) · [question sheet, 120 PYQs](Maths-Questions/topics/16-average.md)
+17. [Geometry](#17-geometry) · [question sheet, 244 PYQs](Maths-Questions/topics/17-geometry.md)
+18. [Problems on Age](#18-problems-on-age) · [question sheet, 263 PYQs](Maths-Questions/topics/18-ages.md)
+19. [Simplification and Square Root](#19-simplification-and-square-root) · [question sheet, 139 PYQs](Maths-Questions/topics/19-simplification.md)
 20. [Exam strategy](#20-exam-strategy)
 21. [One-page rapid revision](#21-one-page-rapid-revision)
 22. [42 practice questions](#22-42-practice-questions)
+23. [Previous-year question sheets (all topics, all years)](#23-previous-year-question-sheets)
 
 ---
 
@@ -48,26 +51,26 @@
 
 **Observed in the 3 PYQ2026 papers** (25 maths questions each) against the README's expected range. **Each question is 1 mark, so average questions = average marks** (a wrong answer costs ⅓ mark).
 
-| Chapter | P1 | P2 | P3 | Avg marks / paper | Marks range | README expected | Priority |
-|---|---:|---:|---:|---:|---:|---|---|
-| Interest | 3 | 2 | 3 | 2.7 | 2 to 3 | 1 to 2 | **Top** |
-| Mensuration | 4 | 2 | 2 | 2.7 | 2 to 4 | 2 to 3 | **Top** |
-| Percentage | 2 | 3 | 2 | 2.3 | 2 to 3 | 1 to 2 | **Top** |
-| Profit & Loss | 2 | 2 | 2 | 2.0 | 2 | 1 to 2 | **Top** |
-| Speed, Time & Distance | 2 | 2 | 2 | 2.0 | 2 | 1 to 2 | **Top** |
-| Trigonometry | 2 | 2 | 2 | 2.0 | 2 | 1 to 2 | **Top** |
-| Algebra | 1 | 1 | 3 | 1.7 | 1 to 3 | 2 to 3 | High |
-| Elementary Statistics | 2 | 1 | 2 | 1.7 | 1 to 2 | 0 to 1 | High |
-| Ratio & Proportion | 2 | 1 | 2 | 1.7 | 1 to 2 | 1 to 2 | High |
-| Time & Work | 1 | 1 | 2 | 1.3 | 1 to 2 | 1 to 2 | High |
-| Data Interpretation | 1 | 1 | 1 | 1.0 | 1 | 1 to 2 | High (always 1) |
-| Mixture & Alligation | 1 | 2 | 0 | 1.0 | 0 to 2 | 0 to 1 | Medium |
-| Number System | 1 | 2 | 0 | 1.0 | 0 to 2 | 3 to 4 | Medium |
-| Average | 0 | 1 | 1 | 0.7 | 0 to 1 | 0 to 1 | Medium |
-| Geometry | 0 | 1 | 1 | 0.7 | 0 to 1 | 1 to 2 | Medium |
-| Problem on Age | 0 | 1 | 0 | 0.3 | 0 to 1 | 0 to 1 | Low |
-| Simplification | 1 | 0 | 0 | 0.3 | 0 to 1 | 3 to 4 | Low (but it hides inside other questions) |
-| **Total** | **25** | **25** | **25** | **25.0** | 25 | 24 to 25 (+ DI 1 to 2) |  |
+| Chapter | P1 | P2 | P3 | Avg marks / paper | Marks range | README expected | Priority | PYQ sheet (all years) |
+|---|---:|---:|---:|---:|---|---|---|---|
+| Interest | 3 | 2 | 3 | 2.7 | 2 to 3 | 1 to 2 | **Top** | [285 questions](Maths-Questions/topics/03-interest.md) |
+| Mensuration | 4 | 2 | 2 | 2.7 | 2 to 4 | 2 to 3 | **Top** | [444 questions](Maths-Questions/topics/04-mensuration.md) |
+| Percentage | 2 | 3 | 2 | 2.3 | 2 to 3 | 1 to 2 | **Top** | [382 questions](Maths-Questions/topics/05-percentage.md) |
+| Profit & Loss | 2 | 2 | 2 | 2.0 | 2 | 1 to 2 | **Top** | [481 questions](Maths-Questions/topics/06-profit-loss.md) |
+| Speed, Time & Distance | 2 | 2 | 2 | 2.0 | 2 | 1 to 2 | **Top** | [367 questions](Maths-Questions/topics/07-speed-time-distance.md) |
+| Trigonometry | 2 | 2 | 2 | 2.0 | 2 | 1 to 2 | **Top** | [210 questions](Maths-Questions/topics/08-trigonometry.md) |
+| Algebra | 1 | 1 | 3 | 1.7 | 1 to 3 | 2 to 3 | High | [664 questions](Maths-Questions/topics/09-algebra.md) |
+| Elementary Statistics | 2 | 1 | 2 | 1.7 | 1 to 2 | 0 to 1 | High | [278 questions](Maths-Questions/topics/10-statistics.md) |
+| Ratio & Proportion | 2 | 1 | 2 | 1.7 | 1 to 2 | 1 to 2 | High | [159 questions](Maths-Questions/topics/11-ratio-proportion.md) |
+| Time & Work | 1 | 1 | 2 | 1.3 | 1 to 2 | 1 to 2 | High | [300 questions](Maths-Questions/topics/12-time-work.md) |
+| Data Interpretation | 1 | 1 | 1 | 1.0 | 1 | 1 to 2 | High (always 1) | [233 questions](Maths-Questions/topics/13-data-interpretation.md) |
+| Mixture & Alligation | 1 | 2 | 0 | 1.0 | 0 to 2 | 0 to 1 | Medium | [40 questions](Maths-Questions/topics/14-mixture-alligation.md) |
+| Number System | 1 | 2 | 0 | 1.0 | 0 to 2 | 3 to 4 | Medium | [422 questions](Maths-Questions/topics/15-number-system.md) |
+| Average | 0 | 1 | 1 | 0.7 | 0 to 1 | 0 to 1 | Medium | [120 questions](Maths-Questions/topics/16-average.md) |
+| Geometry | 0 | 1 | 1 | 0.7 | 0 to 1 | 1 to 2 | Medium | [244 questions](Maths-Questions/topics/17-geometry.md) |
+| Problem on Age | 0 | 1 | 0 | 0.3 | 0 to 1 | 0 to 1 | Low | [263 questions](Maths-Questions/topics/18-ages.md) |
+| Simplification | 1 | 0 | 0 | 0.3 | 0 to 1 | 3 to 4 | Low (but it hides inside other questions) | [139 questions](Maths-Questions/topics/19-simplification.md) |
+| **Total** | **25** | **25** | **25** | **25.0** | 25 | 24 to 25 (+ DI 1 to 2) |  | |
 
 > **Takeaways.** Six chapters (Interest, Mensuration, Percentage, Profit & Loss, Speed-Time-Distance, Trigonometry) give 13 to 15 questions per paper (15, 13 and 13), so master them first. **Profit & Loss, Speed-Time-Distance, Trigonometry and Data Interpretation were the same count in every paper** (2, 2, 2 and 1), which makes them the safest marks. Trigonometry was exactly 2 every time, so do not skip it. Simplification and Number System came out far lower than the README's 3 to 4 each, but BODMAS and fractions are needed inside almost every other question.
 >
@@ -78,6 +81,8 @@
 ---
 
 ## 3. Interest (Simple and Compound)
+
+> **Previous-year questions on this topic:** [Interest (Simple and Compound) question sheet](Maths-Questions/topics/03-interest.md) has all **285** questions from the 2026, 2025 and 2022 papers (2026: 131, 2025: 57, 2022: 97), with options and answers.
 
 **2 to 3 questions per paper.** Seen in 2026: compound interest **compounded half-yearly** (Papers 1, 2), ratio of half-yearly CI to annual CI, **compound depreciation** of a machine and of a car, simple interest on loans from two banks, finding the principal from simple interest, and a CI question on equal amounts after two different years.
 
@@ -114,6 +119,8 @@
 ---
 
 ## 4. Mensuration
+
+> **Previous-year questions on this topic:** [Mensuration question sheet](Maths-Questions/topics/04-mensuration.md) has all **444** questions from the 2026, 2025 and 2022 papers (2026: 114, 2025: 121, 2022: 209), with options and answers.
 
 **2 to 4 questions per paper.** Seen in 2026: **sector of a circle** (angle from the area), **total surface area of a cube** with an algebraic side, **rise in water level** when a cube is immersed, **cylinder melted into a sphere**, **cuboid surface area from painting cost**, **area of a triangle from three sides** (Heron), **cylinder volume from total surface area**, and **sphere** (surface area divided by radius, then volume).
 
@@ -161,13 +168,15 @@
 
 ## 5. Percentage
 
+> **Previous-year questions on this topic:** [Percentage question sheet](Maths-Questions/topics/05-percentage.md) has all **382** questions from the 2026, 2025 and 2022 papers (2026: 83, 2025: 189, 2022: 110), with options and answers.
+
 **2 to 3 questions per paper.** Seen in 2026: **percentage of income saved**, **successive percentage change in revenue**, **depreciation of a car at 20% per year**, **successive increase and decrease**, **change in expenditure and savings**, **voting percentage in a school election**, and an **increase then a loss** of trees.
 
 ### 5.1 Core rules
 
 | Rule | Formula |
 |---|---|
-| Percentage | x% of y = **(x × y)/100**, and x% of y = **y% of x** |
+| Percentage | x% of y = **(x × y)/100**, and x% of y = **y% of x** | [382 questions](Maths-Questions/topics/05-percentage.md) |
 | Increase to a new value | New = Old × (1 + r/100) |
 | Decrease | New = Old × (1 − r/100) |
 | Successive changes a% then b% | **a + b + ab/100** (use a negative sign for a fall) |
@@ -202,6 +211,8 @@
 
 ## 6. Profit and Loss
 
+> **Previous-year questions on this topic:** [Profit and Loss (with Discount) question sheet](Maths-Questions/topics/06-profit-loss.md) has all **481** questions from the 2026, 2025 and 2022 papers (2026: 110, 2025: 177, 2022: 194), with options and answers.
+
 **2 per paper, in all three papers.** Seen in 2026: **successive discounts across four shops** (Papers 2, 3), **equivalent single discount**, **cost price from profit and extra selling price**, **profit equal to the selling price of 12 items on 24 items**, and a **chain of buying and selling**.
 
 ### 6.1 Formulas
@@ -234,6 +245,8 @@
 ---
 
 ## 7. Speed, Time and Distance
+
+> **Previous-year questions on this topic:** [Speed, Time and Distance question sheet](Maths-Questions/topics/07-speed-time-distance.md) has all **367** questions from the 2026, 2025 and 2022 papers (2026: 113, 2025: 149, 2022: 105), with options and answers.
 
 **2 per paper, in all three papers.** Seen in 2026: **average speed including a halt**, **speed needed to cover the same distance in less time**, **two trains in opposite directions** (crossing time, Papers 2 and 3), **average speed around an equilateral triangle**, and **relative speed** (jeeps leaving every 10 minutes).
 
@@ -272,6 +285,8 @@
 ---
 
 ## 8. Trigonometry
+
+> **Previous-year questions on this topic:** [Trigonometry question sheet](Maths-Questions/topics/08-trigonometry.md) has all **210** questions from the 2026, 2025 and 2022 papers (2026: 87, 2025: 46, 2022: 77), with options and answers.
 
 **2 per paper, in all three papers.** Seen in 2026: simplify **(sec A + tan A)(1 − sin A)**, identities with sin, cos, sec and cosec, **height and distance** (tower and angle of elevation), "given m sec A and tan A, find m² cosec A", and "sin θ + cos θ given, find sin³θ + cos³θ".
 
@@ -315,6 +330,8 @@
 
 ## 9. Algebra
 
+> **Previous-year questions on this topic:** [Algebra question sheet](Maths-Questions/topics/09-algebra.md) has all **664** questions from the 2026, 2025 and 2022 papers (2026: 69, 2025: 110, 2022: 485), with options and answers.
+
 **1 to 3 questions per paper.** Seen in 2026: **indices relations** like `10^0.99 = x, x^z = y²` (Papers 1 and 3), simplifying expressions with indices, the value of **(x² − y²)/(x − y)** with square roots, and an expression in x and y from a condition on lengths.
 
 ### 9.1 Formulas
@@ -348,6 +365,8 @@
 
 ## 10. Elementary Statistics
 
+> **Previous-year questions on this topic:** [Elementary Statistics question sheet](Maths-Questions/topics/10-statistics.md) has all **278** questions from the 2026, 2025 and 2022 papers (2026: 101, 2025: 59, 2022: 118), with options and answers.
+
 **1 to 2 per paper.** Seen in 2026: **mode from the mean-median relation** (Papers 1 and 3), **median of grouped data**, and **missing frequency from the mean** (Papers 2 and 3).
 
 ### 10.1 Formulas
@@ -378,6 +397,8 @@
 ---
 
 ## 11. Ratio and Proportion
+
+> **Previous-year questions on this topic:** [Ratio and Proportion (with Partnership) question sheet](Maths-Questions/topics/11-ratio-proportion.md) has all **159** questions from the 2026, 2025 and 2022 papers (2026: 36, 2025: 44, 2022: 79), with options and answers.
 
 **1 to 2 per paper.** Seen in 2026: **fourth proportional**, **mean proportional** (Papers 1, 2, 3), **ratio after adding a number to both terms**, and **incomes and expenses ratio, find the income**.
 
@@ -410,6 +431,8 @@
 
 ## 12. Time and Work (with Pipes and Cistern)
 
+> **Previous-year questions on this topic:** [Time and Work (with Pipes and Cistern) question sheet](Maths-Questions/topics/12-time-work.md) has all **300** questions from the 2026, 2025 and 2022 papers (2026: 52, 2025: 127, 2022: 121), with options and answers.
+
 **1 to 2 per paper.** Seen in 2026: **pipe and leak** (pipes and cistern), **A + B together, A alone, find B** (Paper 2), **workers and days**, and **A and B working partly together** (Paper 3).
 
 ### 12.1 Formulas
@@ -441,6 +464,8 @@
 
 ## 13. Data Interpretation
 
+> **Previous-year questions on this topic:** [Data Interpretation question sheet](Maths-Questions/topics/13-data-interpretation.md) has all **233** questions from the 2026, 2025 and 2022 papers (2026: 33, 2025: 0, 2022: 200), with options and answers.
+
 **Exactly 1 per paper in all three papers** (a pie chart or a bar graph). Seen in 2026: **pie chart, combined students of two courses**, **bar graph, ratio of sales of two branches**, and **pie chart of students**.
 
 | Fact | Rule |
@@ -458,6 +483,8 @@
 ---
 
 ## 14. Mixture and Alligation
+
+> **Previous-year questions on this topic:** [Mixture and Alligation question sheet](Maths-Questions/topics/14-mixture-alligation.md) has all **40** questions from the 2026, 2025 and 2022 papers (2026: 21, 2025: 5, 2022: 14), with options and answers.
 
 **0 to 2 per paper** (1, 2 and 0). Seen in 2026: **price per kg of a rice mixture** (Papers 1 and 2) and **milk and water, replacement and dilution** (Paper 2).
 
@@ -482,6 +509,8 @@
 ---
 
 ## 15. Number System (LCM and HCF)
+
+> **Previous-year questions on this topic:** [Number System (LCM and HCF) question sheet](Maths-Questions/topics/15-number-system.md) has all **422** questions from the 2026, 2025 and 2022 papers (2026: 63, 2025: 110, 2022: 249), with options and answers.
 
 **0 to 2 per paper.** Seen in 2026: **LCM, lights blinking or flashing together** (Papers 1 and 2), **HCF of a number and an LCM** (Paper 2).
 
@@ -519,11 +548,13 @@
 
 ## 16. Average
 
+> **Previous-year questions on this topic:** [Average question sheet](Maths-Questions/topics/16-average.md) has all **120** questions from the 2026, 2025 and 2022 papers (2026: 28, 2025: 46, 2022: 46), with options and answers.
+
 **0 to 1 per paper.** Seen in 2026: **weighted average marks of four grades** (Paper 2) and the **average age of a five-member family** (Paper 3).
 
 | Item | Formula |
 |---|---|
-| Average | **Sum / n** |
+| Average | **Sum / n** | [120 questions](Maths-Questions/topics/16-average.md) |
 | Weighted average | **(n₁a₁ + n₂a₂ + …) / (n₁ + n₂ + …)** |
 | Replacing a member | **New average = old average + (new − old value)/n** |
 
@@ -536,6 +567,8 @@
 ---
 
 ## 17. Geometry
+
+> **Previous-year questions on this topic:** [Geometry question sheet](Maths-Questions/topics/17-geometry.md) has all **244** questions from the 2026, 2025 and 2022 papers (2026: 23, 2025: 65, 2022: 156), with options and answers.
 
 **0 to 1 per paper.** Seen in 2026: **parallel lines cut by a transversal, find an angle** (Papers 2 and 3).
 
@@ -561,6 +594,8 @@
 
 ## 18. Problems on Age
 
+> **Previous-year questions on this topic:** [Problems on Age question sheet](Maths-Questions/topics/18-ages.md) has all **263** questions from the 2026, 2025 and 2022 papers (2026: 33, 2025: 81, 2022: 149), with options and answers.
+
 **0 to 1 per paper.** Seen in 2026: **father and son ages** (Paper 2).
 
 **Method**
@@ -573,6 +608,8 @@
 ---
 
 ## 19. Simplification and Square Root
+
+> **Previous-year questions on this topic:** [Simplification and Square Root question sheet](Maths-Questions/topics/19-simplification.md) has all **139** questions from the 2026, 2025 and 2022 papers (2026: 23, 2025: 33, 2022: 83), with options and answers.
 
 **Seen once in 3 papers** (BODMAS with fractions, Paper 1), but you need it inside almost every other question, so keep your calculation speed up.
 
@@ -719,3 +756,32 @@ Answers are in brackets. Cover them and test yourself.
 ---
 
 *Prepared from `README.md` (syllabus and expected weightage) and `PYQ2026/WEIGHTAGE-2026.md` (observed counts and question types from 3 papers). The attached Sheet was not readable when this file was built, so its data is not included. Compare it with section 2, and confirm the latest exam pattern on the official RRB website.*
+
+---
+
+## 23. Previous-year question sheets
+
+All maths questions from the **2026, 2025 and 2022** papers, one sheet per topic. Open the [master index](Maths-Questions/Index.md) for the counts by year.
+
+| Topic | 2026 | 2025 | 2022 | Total | Sheet |
+|---|---:|---:|---:|---:|---|
+| Interest (Simple and Compound) | 131 | 57 | 97 | 285 | [03-interest.md](Maths-Questions/topics/03-interest.md) |
+| Mensuration | 114 | 121 | 209 | 444 | [04-mensuration.md](Maths-Questions/topics/04-mensuration.md) |
+| Percentage | 83 | 189 | 110 | 382 | [05-percentage.md](Maths-Questions/topics/05-percentage.md) |
+| Profit and Loss (with Discount) | 110 | 177 | 194 | 481 | [06-profit-loss.md](Maths-Questions/topics/06-profit-loss.md) |
+| Speed, Time and Distance | 113 | 149 | 105 | 367 | [07-speed-time-distance.md](Maths-Questions/topics/07-speed-time-distance.md) |
+| Trigonometry | 87 | 46 | 77 | 210 | [08-trigonometry.md](Maths-Questions/topics/08-trigonometry.md) |
+| Algebra | 69 | 110 | 485 | 664 | [09-algebra.md](Maths-Questions/topics/09-algebra.md) |
+| Elementary Statistics | 101 | 59 | 118 | 278 | [10-statistics.md](Maths-Questions/topics/10-statistics.md) |
+| Ratio and Proportion (with Partnership) | 36 | 44 | 79 | 159 | [11-ratio-proportion.md](Maths-Questions/topics/11-ratio-proportion.md) |
+| Time and Work (with Pipes and Cistern) | 52 | 127 | 121 | 300 | [12-time-work.md](Maths-Questions/topics/12-time-work.md) |
+| Data Interpretation | 33 | 0 | 200 | 233 | [13-data-interpretation.md](Maths-Questions/topics/13-data-interpretation.md) |
+| Mixture and Alligation | 21 | 5 | 14 | 40 | [14-mixture-alligation.md](Maths-Questions/topics/14-mixture-alligation.md) |
+| Number System (LCM and HCF) | 63 | 110 | 249 | 422 | [15-number-system.md](Maths-Questions/topics/15-number-system.md) |
+| Average | 28 | 46 | 46 | 120 | [16-average.md](Maths-Questions/topics/16-average.md) |
+| Geometry | 23 | 65 | 156 | 244 | [17-geometry.md](Maths-Questions/topics/17-geometry.md) |
+| Problems on Age | 33 | 81 | 149 | 263 | [18-ages.md](Maths-Questions/topics/18-ages.md) |
+| Simplification and Square Root | 23 | 33 | 83 | 139 | [19-simplification.md](Maths-Questions/topics/19-simplification.md) |
+| Miscellaneous (other maths) | 5 | 6 | 31 | 42 | [99-miscellaneous.md](Maths-Questions/topics/99-miscellaneous.md) |
+
+> The 2022 papers are scanned images, so their text in the sheets is OCR and may contain errors; each such question also shows the original picture. Details are in section 4 of the [master index](Maths-Questions/Index.md#4-how-this-was-built-and-its-limits).
